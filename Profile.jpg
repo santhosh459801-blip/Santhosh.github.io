@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Santhosh A - Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        .header {
+            text-align: center;
+            padding: 40px;
+            background: #000;
+            color: white;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .profile-img {
+            display: block;
+            margin: 20px auto;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+        h2 {
+            color: #222;
+        }
+        ul {
+            line-height: 1.6;
+        }
+        a {
+            color: #0073e6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Santhosh A</h1>
+        <p>Computer Science & Business Systems | Web Development Enthusiast</p>
+    </div>
+
+    <div class="container">
+        <img src="profile.jpg" alt="Santhosh Photo" class="profile-img">
+
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science and Business Systems student passionate about algorithms
+            and web development. I love solving problems and building efficient applications.
+        </p>
+
+        <h2>Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C++</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h2>LinkedIn</h2>
+        <p>
+            <a href="https://www.linkedin.com/in/santhosh-a-853241383" target="_blank">
+                Visit my LinkedIn Profile
+            </a>
+        </p>
+
+        <h2>Projects</h2>
+        <p>(Tell me your projects — I will add them beautifully here!)</p>
+    </div>
+
+</body>
+</html>
